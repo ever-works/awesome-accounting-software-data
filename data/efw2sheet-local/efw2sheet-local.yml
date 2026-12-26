@@ -1,0 +1,12 @@
+name: "EFW2Sheet Local"
+description: "Browser tool for US W-2 filing files: turns a payroll CSV into the 512-byte EFW2 format of the Social Security Administration (tax years 2025 and 2026), converts EFW2 back to CSV, runs pre-checks and compares totals with Form 941. Data stays in the browser."
+source_url: "https://efw2.deepfundai.com/"
+category: "Regional & Tax-Specific"
+tags:
+  - "free-plan"
+  - "tax"
+  - "smb"
+  - "bookkeeping"
+icon_url: "https://icons.duckduckgo.com/ip3/efw2.deepfundai.com.ico"
+markdown: "## Details\n\nEFW2Sheet Local converts CSV payroll sheets into 512-byte W-2 EFW2 files (SSA Pub 42-007, tax years 2025 and 2026), parses existing EFW2 files back to CSV for Excel, runs checks before AccuWage, and reconciles Q1 to Q4 Form 941 totals. Files are processed in the browser, and the page's security policy blocks outgoing connections.\n\n## Pricing\n\nFree preview with no signup and synthetic sample data. Paid one-time licenses are planned; checkout is currently disabled.\n\n## Notes\n\nIndependent formatting tool, not affiliated with the SSA or IRS and not an electronic filing transmitter. Verify final files in the official SSA AccuWage Online before filing.\n\n## Links\n\n- Website: <https://efw2.deepfundai.com/>\n"
+updated_at: "2026-12-26 08:09"
