@@ -1,0 +1,12 @@
+name: "ExportFerry Bills"
+description: "Browser tool that reads an Odoo backup on your own computer and exports posted vendor bills to CSV, with their PDF attachments filed by company, supplier and bill and missing files flagged."
+source_url: "https://exportferry.com/odoo-vendor-bill-pdfs/"
+category: "SMB Accounting"
+tags:
+  - "paid"
+  - "bookkeeping"
+  - "erp"
+  - "desktop"
+icon_url: "https://icons.duckduckgo.com/ip3/exportferry.com.ico"
+markdown: "## Details\n\nExportFerry Bills helps with the handover of an Odoo company file, when a bookkeeper needs both a register of posted vendor bills and the original documents. It reads an unencrypted backup (a plain PostgreSQL `dump.sql` and its matching filestore) in desktop Chrome or Edge, without an account or upload. Files are checked against their stored checksum before they are copied, and a review list names bills without a PDF and links to missing files.\n\nIt covers posted vendor bills and PDFs attached directly to them. Drafts, credit notes, files attached in message threads and external storage are left out. It posts no entries and keeps no ledger.\n\n## Pricing\n\nPaid, US$19 once plus applicable tax, for version 0.3 and one organization. The free trial checks all attachment links and previews up to three index rows without copying PDFs.\n\n## Notes\n\nIndependent tool, not affiliated with Odoo.\n\n## Links\n\n- Website: <https://exportferry.com/odoo-vendor-bill-pdfs/>\n"
+updated_at: "2026-12-27 08:13"
