@@ -1,0 +1,10 @@
+name: "Kraft"
+description: "Open-source Linux desktop app that small businesses use to create and manage offers, invoices and other office documents. Written in Qt."
+source_url: "https://volle-kraft-voraus.de/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "desktop"
+icon_url: "https://volle-kraft-voraus.de/en/assets/img/logo.svg"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://volle-kraft-voraus.de/>\n- Repository: <https://github.com/dragotin/kraft>\n\nLicense: GPLv2+.\n"
+updated_at: "2026-12-28 12:02"
