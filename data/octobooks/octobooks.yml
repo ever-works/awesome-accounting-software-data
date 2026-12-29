@@ -1,5 +1,5 @@
 name: "Octobooks"
-description: "Full accounting software for UK, German and Austrian companies, built for AI: Amazon and Shopify built in, receipts fetched, an MCP connector for Claude."
+description: "Accounting software for companies and sole traders in the UK, Germany and Austria, with bookkeeping, invoicing, VAT figures and year end. An MCP connector lets Claude work in the books, and every plan includes a REST API."
 source_url: "https://octobooks.ai/"
 category: "SMB Accounting"
 tags:
@@ -10,5 +10,5 @@ tags:
   - "uk"
   - "paid"
 icon_url: "https://icons.duckduckgo.com/ip3/octobooks.ai.ico"
-markdown: "## Overview\n\nFull accounting software for companies and sole traders in the UK, Germany and Austria: bookkeeping, bank, invoices, VAT, payroll and year end in one place. Built for AI: it works from inside Claude through its own MCP connector, so an assistant can post and check entries under the rules the user sets.\n\n## Features\n\n- Amazon and Shopify settlements come in directly, fees and cost of goods included\n- Receipts fetched from suppliers and scanned with the phone app\n- Hosted MCP connector (OAuth 2.1) for Claude, plus a REST API with webhooks\n- Code blocks that put finance views into your own ERP\n- Share capital in the books: cap table, share issues and funding rounds\n\n## Pricing\n\nSolo 15 GBP / 19 EUR a month, Starter 29 a month, Growth 59 a month, before VAT. 7 days free, no card needed.\n\n## Links\n\n- Website: <https://octobooks.ai/>\n- Pricing: <https://octobooks.ai/pricing.html>\n- MCP connector docs: <https://octobooks.ai/docs/connector.html>\n"
-updated_at: "2026-12-29 04:25"
+markdown: "## Overview\n\nAccounting software for companies and sole traders in the UK, Germany and Austria: bookkeeping, bank statements, invoices, VAT figures and year end in one place. Claude and other MCP clients can work in the books through its connector, and the user sets who releases entries, invoices and returns.\n\n## Features\n\n- Amazon and Shopify accounting, with fees, cost of sales and margins (included in Growth, an add-on per shop on Solo and Starter)\n- Receipts scanned with the phone app and matched to bank lines\n- Hosted MCP connector for Claude, plus a REST API with webhooks on every plan\n- Code blocks that put finance pages into your own ERP\n- Several companies with intercompany matching and a group view\n\nUK VAT returns are prepared in full, but can't be sent to HMRC from Octobooks yet.\n\n## Pricing\n\nSolo 15 GBP or 19 EUR a month, Starter 29 and Growth 59 in either currency, before VAT. 7 days free, no card needed.\n\n## Links\n\n- Website: <https://octobooks.ai/>\n- Pricing: <https://octobooks.ai/pricing.html>\n- MCP connector docs: <https://octobooks.ai/docs/connector.html>\n"
+updated_at: "2026-12-29 08:15"
