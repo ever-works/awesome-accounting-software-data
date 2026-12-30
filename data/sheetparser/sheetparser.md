@@ -5,12 +5,11 @@
 ## Key Capabilities
 
 - Digital PDFs, paper scans, and phone photos up to 500 pages/file
-- Verifies `Opening + Deposits - Withdrawals = Closing` to 0.00 tolerance and flags mismatches beside the source PDF page
+- Verifies `Opening + Deposits - Withdrawals = Closing` and flags mismatches beside the source PDF page
 - Multi-month continuity checks across up to 12 statements
-- Exports 4-tab Excel (.xlsx), CSV, Xero CSV, Sage CSV, QuickBooks (.QBO with unique row IDs, .IIF), Quicken (.QFX, .QIF), and JSON
+- Exports 4-tab Excel (.xlsx), CSV, Xero CSV, Sage CSV, QuickBooks (.QBO, .IIF), Quicken (.QFX, .QIF), and JSON
 
 ## Links
 
 - Website: <https://sheetparser.com/>
 - Tested Banks: <https://sheetparser.com/tested-banks>
-- Converter Comparison: <https://sheetparser.com/guides/bank-statement-automation-alternatives>
