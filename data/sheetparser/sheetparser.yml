@@ -1,0 +1,13 @@
+name: "SheetParser"
+description: "Browser-based bank and credit card statement converter that extracts digital PDFs, paper scans, and phone photos into Excel, CSV, Xero CSV, and QuickBooks (.QBO/.IIF) with row-by-row balance verification and multi-month continuity checks."
+source_url: "https://sheetparser.com/"
+category: "SMB Accounting"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "cloud"
+  - "smb"
+  - "bookkeeping"
+icon_url: "https://icons.duckduckgo.com/ip3/sheetparser.com.ico"
+markdown: "## Pricing\n\n5 free pages on email sign-in (all formats, scans included). One-time non-expiring page passes from $9.90 (30 pages) to $149 (1,500 pages); Firm monthly plans at $29/mo (500 pages) and $39/mo (1,200 pages).\n\n## Key Capabilities\n\n- Digital PDFs, paper scans, and phone photos up to 500 pages/file\n- Verifies `Opening + Deposits - Withdrawals = Closing` and flags mismatches beside the source PDF page\n- Multi-month continuity checks across up to 12 statements\n- Exports 4-tab Excel (.xlsx), CSV, Xero CSV, Sage CSV, QuickBooks (.QBO, .IIF), Quicken (.QFX, .QIF), and JSON\n\n## Links\n\n- Website: <https://sheetparser.com/>\n- Tested Banks: <https://sheetparser.com/tested-banks>\n"
+updated_at: "2026-12-30 08:12"
